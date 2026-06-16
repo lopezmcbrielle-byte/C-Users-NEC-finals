@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoGrow Society</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-state">
+
+    <div id="login-screen" class="view-layer">
+        <header class="navbar navbar-auth">
+            <div class="logo-container">
+                <div class="logo-mark"></div>
+                <span class="brand-name">ECOGROW SOCIETY</span>
+            </div>
+            
+            <form class="nav-inputs" id="top-bar-login-form">
+                <div class="nav-field">
+                    <label for="top-username">Username:</label>
+                    <input type="text" id="top-username" required autocomplete="off">
+                </div>
+                <div class="nav-field">
+                    <label for="top-password">Password:</label>
+                    <input type="password" id="top-password" required>
+                </div>
+                <button type="submit" class="top-login-badge-btn">LOG IN</button>
+            </form>
+        </header>
+
+        <main class="hero-wrapper">
+            <section class="hero-message">
+                <h1>TAKE BOLD ACTION TODAY</h1>
+                <h1>FOR OUR COMMUNITY</h1>
+                <h1>FIGHT FOR THE FUTURE BY MAKING</h1>
+                <h1>GREEN CHOICE</h1>
+                <p class="tagline">FRIENDLY GREEN WEBSITE!</p>
+            </section>
+
+            <section class="card-container">
+                <div class="login-card" id="signup-card-container">
+                    <h2>create account</h2>
+                    <p class="card-subtitle">WELCOME BACK PLEASE LOG IN TO YOUR ACCOUNT!</p>
+                    
+                    <div id="error-message-banner" class="error-banner hidden">Account credentials mismatch! Please verify details in the top bar.</div>
+
+                    <form class="login-form" id="register-form">
+                        <div class="input-group">
+                            <input type="text" id="reg-username" placeholder="USERNAME" required autocomplete="off">
+                            <span class="field-icon-wrapper"><i class="fa-regular fa-user"></i></span>
+                        </div>
+                        <div class="input-group">
+                            <input type="password" id="reg-password" placeholder="PASSWORD" required>
+                            <span class="field-icon-wrapper"><i class="fa-regular fa-eye-slash"></i></span>
+                        </div>
+                        <div class="remember-option">
+                            <input type="checkbox" id="remember-me">
+                            <label for="remember-me">REMEMBER ME</label>
+                        </div>
+                        <button type="submit" class="submit-btn" id="create-account-btn">create account</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+    </div>
+
+
+    <div id="dashboard-screen" class="view-layer hidden">
+        <header class="navbar navbar-main">
+            <div class="logo-container">
+                <div class="logo-mark"></div>
+                <span class="brand-name">ECOGROW SOCIETY</span>
+            </div>
+            
+            <nav class="center-nav">
+                <a href="#" class="nav-item active"><i class="fa-solid fa-house"></i></a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-calendar-days"></i></a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-users"></i></a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-award"></i></a>
+                <a href="#" class="nav-item"><i class="fa-solid fa-seedling"></i></a>
+            </nav>
+
+            <div class="right-nav">
+                <button class="icon-btn" id="msg-toggle-btn"><i class="fa-regular fa-comment-dots"></i></button>
+                <button class="icon-btn" id="notif-toggle-btn"><i class="fa-regular fa-bell"></i></button>
+                <button class="icon-btn" id="logout-toggle-btn"><i class="fa-solid fa-arrow-right-from-bracket"></i></button>
+            </div>
+        </header>
+
+        <main class="dashboard-container">
+            <div class="feed-column">
+                
+                <div class="create-post-card">
+                    <div class="mock-avatar"></div>
+                    <div class="mock-input-field"></div>
+                    <button class="image-upload-btn"><i class="fa-regular fa-image"></i></button>
+                </div>
+
+                <div class="posts-feed">
+                    
+                    <div class="post-card interactive-feed-card" id="target-post-card-1">
+                        <div class="post-header">
+                            <div class="mock-avatar"></div>
+                            <span class="username">cherry.fc28</span>
+                        </div>
+                        <div class="post-image-container">
+                            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=600" alt="Sustainable Farmer Profile">
+                        </div>
+                        
+                        <div class="post-meta-interactive-row">
+                            <div class="interaction-counters-bar">
+                                <button class="like-action-trigger-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                                <span class="metrics-counter-label"><strong class="count-val">0</strong></span>
+                                
+                                <button class="comment-action-focus-btn">
+                                    <i class="fa-regular fa-comment"></i>
+                                </button>
+                                
+                                <button class="share-action-btn">
+                                    <i class="fa-regular fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="post-comments-wrapper">
+                            <span class="comments-header-title">Comments</span>
+                            <div class="comments-rendered-list">
+                                <div class="single-comment-node">
+                                    <div class="mock-avatar comment-avatar"></div>
+                                    <div class="comment-bubble-text">what a great harvest bro..</div>
+                                </div>
+                            </div>
+                            
+                            <form class="comment-entry-form-row">
+                                <input type="text" placeholder="Add a comment..." class="comment-input-field-box" required>
+                                <button type="submit" class="comment-submit-plane-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="post-card interactive-feed-card" id="target-post-card-2">
+                        <div class="post-header">
+                            <div class="mock-avatar"></div>
+                            <span class="username">eco_warrior</span>
+                        </div>
+                        <div class="post-image-container">
+                            <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?q=80&w=600" alt="Greenhouse Patch">
+                        </div>
+                        
+                        <div class="post-meta-interactive-row">
+                            <div class="interaction-counters-bar">
+                                <button class="like-action-trigger-btn">
+                                    <i class="fa-regular fa-heart"></i>
+                                </button>
+                                <span class="metrics-counter-label"><strong class="count-val">3</strong></span>
+                                
+                                <button class="comment-action-focus-btn">
+                                    <i class="fa-regular fa-comment"></i>
+                                </button>
+                                
+                                <button class="share-action-btn">
+                                    <i class="fa-regular fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="post-comments-wrapper">
+                            <span class="comments-header-title">Comments</span>
+                            <div class="comments-rendered-list"></div>
+                            
+                            <form class="comment-entry-form-row">
+                                <input type="text" placeholder="Add a comment..." class="comment-input-field-box" required>
+                                <button type="submit" class="comment-submit-plane-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <aside class="dropdown-panel" id="messages-panel">
+                <h3 class="panel-heading">messages</h3>
+                <div class="panel-list">
+                    <div class="chat-thread-item item-highlighted" id="open-pampam-chat-row" style="cursor: pointer;">
+                        <div class="mock-avatar panel-avatar"></div>
+                        <div class="panel-item-details">
+                            <div class="panel-item-meta">
+                                <span class="actor-title">pampam.88</span>
+                                <span class="timestamp-label">11:11</span>
+                            </div>
+                            <div class="panel-preview-row">
+                                <p class="preview-subtext" id="latest-preview-msg">sybao, im busy</p>
+                                <span class="indicator-dot yellow-dot" id="unread-msg-dot"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <aside class="active-chat-window-box" id="pampam-chat-window">
+                <div class="chat-window-header">
+                    <div class="header-left-meta">
+                        <div class="mock-avatar window-header-avatar"></div>
+                        <span class="window-title-username">pampam.88</span>
+                    </div>
+                    <button class="close-chat-window-btn" id="close-chat-window-trigger"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <div class="chat-window-body-scroller" id="chat-messages-container">
+                    <div class="chat-bubble bubble-sent">Are you free?</div>
+                    <div class="chat-bubble bubble-received">sybao, im busy</div>
+                </div>
+                <form class="chat-window-footer" id="chat-message-submit-form">
+                    <button type="button" class="footer-attachment-btn"><i class="fa-regular fa-image"></i></button>
+                    <div class="input-track-wrapper">
+                        <input type="text" id="chat-text-input-field" placeholder="Enter a message" autocomplete="off">
+                    </div>
+                    <button type="submit" class="footer-send-msg-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </aside>
+
+            <aside class="dropdown-panel" id="notifications-panel">
+                <h3 class="panel-heading">notifications</h3>
+                <div class="panel-list">
+                    <div class="chat-thread-item item-highlighted" id="notif-reaction-item-trigger" style="cursor: pointer;">
+                        <div class="mock-avatar panel-avatar"></div>
+                        <div class="panel-item-details">
+                            <div class="panel-preview-row">
+                                <p class="preview-subtext"><strong style="color:#fff;">pampam.88</strong> reacted to your post</p>
+                                <span class="indicator-dot yellow-dot" id="notif-alert-dot"></span>
+                            </div>
+                            <span class="timestamp-label" style="margin-top: 2px;">5mins</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <aside class="logout-confirm-overlay" id="logout-confirm-panel">
+                <button class="action-logout-trigger" id="execute-logout-btn">LOG OUT</button>
+            </aside>
+        </main>
+    </div>
+
+    <script>
+        // Memory variables tracking dynamic temporary sign up registration inputs
+        let cachedAuthUsername = "";
+        let cachedAuthPassword = "";
+
+        const registerForm = document.getElementById('register-form');
+        const topBarLoginForm = document.getElementById('top-bar-login-form');
+        const signupCardContainer = document.getElementById('signup-card-container');
+        const errorBanner = document.getElementById('error-message-banner');
+
+        const topUserField = document.getElementById('top-username');
+        const topPassField = document.getElementById('top-password');
+
+        const loginScreen = document.getElementById('login-screen');
+        const dashboardScreen = document.getElementById('dashboard-screen');
+        
+        const msgBtn = document.getElementById('msg-toggle-btn');
+        const notifBtn = document.getElementById('notif-toggle-btn');
+        const logoutBtn = document.getElementById('logout-toggle-btn');
+        
+        const msgPanel = document.getElementById('messages-panel');
+        const notifPanel = document.getElementById('notifications-panel');
+        const logoutPanel = document.getElementById('logout-confirm-panel');
+        const executeLogoutBtn = document.getElementById('execute-logout-btn');
+
+        const openChatRowBtn = document.getElementById('open-pampam-chat-row');
+        const pampamChatWindow = document.getElementById('pampam-chat-window');
+        const closeChatWindowTrigger = document.getElementById('close-chat-window-trigger');
+        const chatMessageSubmitForm = document.getElementById('chat-message-submit-form');
+        const chatTextInputField = document.getElementById('chat-text-input-field');
+        const chatMessagesContainer = document.getElementById('chat-messages-container');
+        const unreadMsgDot = document.getElementById('unread-msg-dot');
+        const notifReactionItemTrigger = document.getElementById('notif-reaction-item-trigger');
+        const notifAlertDot = document.getElementById('notif-alert-dot');
+
+        // Step 1: User fills the card form and triggers account creation
+        registerForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            cachedAuthUsername = document.getElementById('reg-username').value.trim();
+            cachedAuthPassword = document.getElementById('reg-password').value;
+
+            // Highlight the top log-in area to let users know where to go next
+            topUserField.focus();
+            topUserField.style.boxShadow = "0 0 10px #00ff1a";
+            topPassField.style.boxShadow = "0 0 10px #00ff1a";
+            
+            // Visual alert nudge to input inside top bar
+            errorBanner.textContent = "Account prepared! Now use the top bar login fields to access the system.";
+            errorBanner.style.backgroundColor = "#24693d";
+            errorBanner.classList.remove('hidden');
+        });
+
+        // Step 2: User completes login from upper right header form structure 
+        topBarLoginForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const inputUser = topUserField.value.trim();
+            const inputPass = topPassField.value;
+
+            // Check if top inputs match registration variables perfectly
+            if (cachedAuthUsername !== "" && inputUser === cachedAuthUsername && inputPass === cachedAuthPassword) {
+                // Smooth transition directly into application main timeline feed dashboard layer
+                loginScreen.classList.add('hidden');
+                dashboardScreen.classList.remove('hidden');
+                document.body.className = "dashboard-state";
+                
+                // Clear state completely
+                registerForm.reset();
+                topBarLoginForm.reset();
+                topUserField.style.boxShadow = "none";
+                topPassField.style.boxShadow = "none";
+                errorBanner.classList.add('hidden');
+            } else {
+                // Flash Error validation styling state
+                errorBanner.textContent = "Account credentials mismatch! Please verify details in the top bar.";
+                errorBanner.style.backgroundColor = "#ff3b3b";
+                errorBanner.classList.remove('hidden');
+                topPassField.value = "";
+                topPassField.focus();
+            }
+        });
+
+        // Safe Logout Routine Action
+        executeLogoutBtn.addEventListener('click', () => {
+            dashboardScreen.classList.add('hidden');
+            loginScreen.classList.remove('hidden');
+            document.body.className = "login-state";
+            
+            // Reset dynamic message layers 
+            closeAllPanels();
+            pampamChatWindow.classList.remove('show');
+            errorBanner.classList.add('hidden');
+            cachedAuthUsername = "";
+            cachedAuthPassword = "";
+        });
+
+        // Popups and Toggle Controls Panel Dropdowns
+        msgBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const panelIsOpen = msgPanel.classList.contains('show');
+            closeAllPanels();
+            if(!panelIsOpen) {
+                msgPanel.classList.add('show');
+                msgBtn.classList.add('active-icon');
+            }
+        });
+
+        notifBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const panelIsOpen = notifPanel.classList.contains('show');
+            closeAllPanels();
+            if(!panelIsOpen) {
+                notifPanel.classList.add('show');
+                notifBtn.classList.add('active-icon');
+            }
+        });
+
+        logoutBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const panelIsOpen = logoutPanel.classList.contains('show');
+            closeAllPanels();
+            if(!panelIsOpen) {
+                logoutPanel.classList.add('show');
+                logoutBtn.classList.add('active-icon');
+            }
+        });
+
+        openChatRowBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            pampamChatWindow.classList.add('show');
+            unreadMsgDot.style.display = 'none';
+            chatMessagesContainer.scrollTop = chatMessagesContainer.scrollHeight;
+        });
+
+        closeChatWindowTrigger.addEventListener('click', (e) => {
+            e.stopPropagation();
+            pampamChatWindow.classList.remove('show');
+        });
+
+        chatMessageSubmitForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const inputVal = chatTextInputField.value.trim();
+            if(!inputVal) return;
+
+            const newSentBubble = document.createElement('div');
+            newSentBubble.className = 'chat-bubble bubble-sent';
+            newSentBubble.textContent = inputVal;
+            chatMessagesContainer.appendChild(newSentBubble);
+            
+            chatTextInputField.value = '';
+            chatMessagesContainer.scrollTop = chatMessagesContainer.scrollHeight;
+        });
+
+        notifReactionItemTrigger.addEventListener('click', (e) => {
+            e.stopPropagation();
+            closeAllPanels();
+            notifAlertDot.style.display = 'none';
+
+            const targetPostCard = document.getElementById('target-post-card-1');
+            if(targetPostCard) {
+                document.querySelectorAll('.interactive-feed-card').forEach(c => c.classList.remove('selected-focus'));
+                targetPostCard.classList.add('selected-focus');
+                targetPostCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        });
+
+        const feedCards = document.querySelectorAll('.interactive-feed-card');
+        feedCards.forEach(card => {
+            card.addEventListener('click', (e) => {
+                if(e.target.closest('.like-action-trigger-btn') || e.target.closest('.comment-entry-form-row')) return;
+                document.querySelectorAll('.interactive-feed-card').forEach(c => c.classList.remove('selected-focus'));
+                card.classList.add('selected-focus');
+            });
+
+            const likeBtn = card.querySelector('.like-action-trigger-btn');
+            const countLabel = card.querySelector('.count-val');
+            let isLiked = false;
+            let currentLikes = parseInt(countLabel.textContent, 10);
+
+            likeBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const heartIcon = likeBtn.querySelector('i');
+                if(!isLiked) {
+                    heartIcon.className = "fa-solid fa-heart liked-solid-black";
+                    currentLikes++;
+                    isLiked = true;
+                } else {
+                    heartIcon.className = "fa-regular fa-heart";
+                    currentLikes--;
+                    isLiked = false;
+                }
+                countLabel.textContent = currentLikes;
+            });
+
+            const commentFocusBtn = card.querySelector('.comment-action-focus-btn');
+            const commentInput = card.querySelector('.comment-input-field-box');
+            
+            commentFocusBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                commentInput.focus();
+            });
+
+            const commentForm = card.querySelector('.comment-entry-form-row');
+            const commentsList = card.querySelector('.comments-rendered-list');
+
+            commentForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const commentTxt = commentInput.value.trim();
+                if(!commentTxt) return;
+
+                const commentNode = document.createElement('div');
+                commentNode.className = 'single-comment-node';
+                commentNode.innerHTML = `
+                    <div class="mock-avatar comment-avatar"></div>
+                    <div class="comment-bubble-text">${commentTxt}</div>
+                `;
+                commentsList.appendChild(commentNode);
+                commentInput.value = '';
+            });
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!msgPanel.contains(e.target) && !notifPanel.contains(e.target) && !logoutPanel.contains(e.target)) {
+                closeAllPanels();
+            }
+            if(!e.target.closest('.interactive-feed-card')) {
+                feedCards.forEach(c => c.classList.remove('selected-focus'));
+            }
+        });
+
+        function closeAllPanels() {
+            msgPanel.classList.remove('show');
+            notifPanel.classList.remove('show');
+            logoutPanel.classList.remove('show');
+            msgBtn.classList.remove('active-icon');
+            notifBtn.classList.remove('active-icon');
+            logoutBtn.classList.remove('active-icon');
+        }
+    </script>
+</body>
+</html>
